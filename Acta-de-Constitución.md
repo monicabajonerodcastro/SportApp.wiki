@@ -1,0 +1,1 @@
+En el siguiente archivo, se encuentra el PDF del Acta de Constitución
