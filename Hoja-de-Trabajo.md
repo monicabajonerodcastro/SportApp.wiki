@@ -13,8 +13,10 @@
 
 
 ## Backlog de arquitectura
-El Backlog de Arquitectura se manejó dentro del mismo [tablero del proyecto](https://github.com/users/monicabajonerodcastro/projects/2). Se definieron las siguientes historias necesarias para completar las tareas de Arquitecura bajo la [épica "Arquitectura"](https://github.com/monicabajonerodcastro/SportApp/milestone/5):
-* [#9 - Creación EDT](* https://github.com/monicabajonerodcastro/SportApp/issues/9)
+El Backlog de Arquitectura se manejó dentro del mismo [tablero del proyecto](https://github.com/users/monicabajonerodcastro/projects/2). 
+
+Se definieron las siguientes historias necesarias para completar las tareas de Arquitecura bajo la [épica "Arquitectura"](https://github.com/monicabajonerodcastro/SportApp/milestone/5):
+* [#9 - Creación EDT](https://github.com/monicabajonerodcastro/SportApp/issues/9)
 * [#10 - Creación de objetivos de arquitectura](https://github.com/monicabajonerodcastro/SportApp/issues/10)
 * [#11 - Creación de restricciones de negocio](https://github.com/monicabajonerodcastro/SportApp/issues/11)
 * [#12 - Creación de restricciones de tecnología](https://github.com/monicabajonerodcastro/SportApp/issues/12)
