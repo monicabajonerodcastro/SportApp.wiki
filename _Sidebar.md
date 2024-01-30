@@ -7,3 +7,4 @@ Semana 2
 * [Documento de alcance (EDT)](https://github.com/monicabajonerodcastro/SportApp/wiki/Documento-de-Alcance)
 * [Hoja de Trabajo](https://github.com/monicabajonerodcastro/SportApp/wiki/Hoja-de-Trabajo)
 * [Documento de estrategia de pruebas](https://github.com/monicabajonerodcastro/SportApp/wiki/Documento-de-Estrategia-de-Pruebas)
+* [Visión de Arquitectura](https://github.com/monicabajonerodcastro/SportApp/wiki/Vision-de-Arquitectura)
