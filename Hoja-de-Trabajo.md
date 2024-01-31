@@ -46,6 +46,12 @@ Se definen los siguientes ítems relacionados a requisitos funcionales:
 * [#7 - Gestión de Sesión de entrenamiento](https://github.com/monicabajonerodcastro/SportApp/issues/7)
 * [#8 - Calendario de Entrenamientos](https://github.com/monicabajonerodcastro/SportApp/issues/8)
 
+Se definen los siguientes ítems relacionados a atributos de calidad:
+
+* [#26 - Latencia](https://github.com/monicabajonerodcastro/SportApp/issues/26)
+* [#27 - Escalabilidad](https://github.com/monicabajonerodcastro/SportApp/issues/27)
+* [#28 - Disponibilidad](https://github.com/monicabajonerodcastro/SportApp/issues/28)
+
 Se definieron las siguientes historias necesarias para completar las tareas de Arquitecura bajo la [épica "Arquitectura"](https://github.com/monicabajonerodcastro/SportApp/milestone/5):
 * [#9 - Creación EDT](https://github.com/monicabajonerodcastro/SportApp/issues/9)
 * [#10 - Creación de objetivos de arquitectura](https://github.com/monicabajonerodcastro/SportApp/issues/10)
