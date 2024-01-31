@@ -24,6 +24,14 @@
 
 ## Requisitos de calidad
 
+* Se debe poder agendar una sesión con un entrenador/médico en menos de 2 segundos
+* El registro, clasificación y recomendación de planes de un usuarios debe realizarse en menos de 3 segundos
+* El registro de usuarios debe funcionar 7x24x365
+* Cuando ocurren eventos masivos, como competencias o salidas deportivas, el registro de usuarios puede darse en grandes volúmenes, se debe seguir  respondiendo en el tiempo establecido, hasta con 1000 registros simultáneos
+* La comunicación con aplicaciones complementarias (como strava) debe realizarse en menos de 2 segundos y se debe garantizar que ningún dato se pierda en caso de no contar con comunicación al momento de enviar la información a la aplicación tercera
+* El cálculo y visualización de indicadores de salud como FTP y VO2 max debe ocurrir en menos de tres segundos después de terminado un evento deportivo
+
+
 
 ## Backlog de arquitectura
 El Backlog de Arquitectura se manejó dentro del mismo [tablero del proyecto](https://github.com/users/monicabajonerodcastro/projects/2). 
