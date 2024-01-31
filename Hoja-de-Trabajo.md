@@ -35,6 +35,10 @@ usuarios latinoamericanos para apoyar la práctica de la actividad física
 ## Backlog de arquitectura
 El Backlog de Arquitectura se manejó dentro del mismo [tablero del proyecto](https://github.com/users/monicabajonerodcastro/projects/2). 
 
+Se definen los siguientes ítems relacionados a requisitos funcionales:
+
+* [#1 - Crear Usuario](https://github.com/monicabajonerodcastro/SportApp/issues/1)
+
 Se definieron las siguientes historias necesarias para completar las tareas de Arquitecura bajo la [épica "Arquitectura"](https://github.com/monicabajonerodcastro/SportApp/milestone/5):
 * [#9 - Creación EDT](https://github.com/monicabajonerodcastro/SportApp/issues/9)
 * [#10 - Creación de objetivos de arquitectura](https://github.com/monicabajonerodcastro/SportApp/issues/10)
