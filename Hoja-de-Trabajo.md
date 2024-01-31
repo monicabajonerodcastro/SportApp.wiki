@@ -38,6 +38,13 @@ El Backlog de Arquitectura se manejó dentro del mismo [tablero del proyecto](ht
 Se definen los siguientes ítems relacionados a requisitos funcionales:
 
 * [#1 - Crear Usuario](https://github.com/monicabajonerodcastro/SportApp/issues/1)
+* [#2 - Ingreso de usuarios](https://github.com/monicabajonerodcastro/SportApp/issues/2)
+* [#3 - Registro de Servicios](https://github.com/monicabajonerodcastro/SportApp/issues/3)
+* [#4 - Vista de "Estado de Cuenta"](https://github.com/monicabajonerodcastro/SportApp/issues/4)
+* [#5 - Recordatorios de ingesta de líquido y comida](https://github.com/monicabajonerodcastro/SportApp/issues/5)
+* [#6 - Avisos sobre eventos cercanos](https://github.com/monicabajonerodcastro/SportApp/issues/6)
+* [#7 - Gestión de Sesión de entrenamiento](https://github.com/monicabajonerodcastro/SportApp/issues/7)
+* [#8 - Calendario de Entrenamientos](https://github.com/monicabajonerodcastro/SportApp/issues/8)
 
 Se definieron las siguientes historias necesarias para completar las tareas de Arquitecura bajo la [épica "Arquitectura"](https://github.com/monicabajonerodcastro/SportApp/milestone/5):
 * [#9 - Creación EDT](https://github.com/monicabajonerodcastro/SportApp/issues/9)
