@@ -2,9 +2,9 @@
 
 ## Objetivos
 
-*Posicionar a SportApp como un jugador principal en el segmento de las aplicaciones de salud y bienestar basadas en el deporte y la buena alimentación de sus usuarios en Latinoamerica.
-*Incursionar en el segmento de las aplicaciones de apoyo y gestión a deportistas no profesionales
-*Desarrollar una aplicación web y mobile que se diferencie de otras aplicaciones y plataformas ya existentes, ofreciendo servicios a
+* Posicionar a SportApp como un jugador principal en el segmento de las aplicaciones de salud y bienestar basadas en el deporte y la buena alimentación de sus usuarios en Latinoamerica.
+* Incursionar en el segmento de las aplicaciones de apoyo y gestión a deportistas no profesionales
+* Desarrollar una aplicación web y mobile que se diferencie de otras aplicaciones y plataformas ya existentes, ofreciendo servicios a
 usuarios latinoamericanos para apoyar la práctica de la actividad física
 
 ## Restricciones de negocio
