@@ -5,8 +5,21 @@
 
 ## Restricciones de negocio
 
+* SportApp tiene 8 semanas para diseñar la arquitectura de este sistema, incluidas pruebas de concepto y experimentos de arquitectura​
+
+* SportApp  tiene 8 semanas para desarrollar una primera versión de la aplicación​
+
+* Se tiene presupuesto para un equipo de arquitectura de 4 personas  y pagar un equipo de desarrollo de 4 personas​
+
+* El recaudo de dinero proveniente de inversión de riesgo depende de mostrar un prototipo al finalizar las 16 semanas, por lo que esta fecha no es modificable
 
 ## Restricciones de tecnología
+
+* Dado que el equipo de trabajo tiene experiencia en Python, esta tecnología debe ser utilizada como plataforma de ejecución de la nueva solución​
+
+* Es mandatorio que se tengan clientes móviles y web para la solución​
+
+* Uso de algún proveedor de nube para la solución
 
 
 ## Requisitos de calidad
