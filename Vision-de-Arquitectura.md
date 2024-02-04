@@ -40,4 +40,5 @@ La empresa SportApp desea desarrollar una aplicación web y móvil que apoye y g
 ![diagrama_componentes drawio(2)](https://github.com/monicabajonerodcastro/SportApp/assets/42516007/e409b095-1812-48b4-adc5-20b93710ee5f)
 
 ## Modelo de despliegue 
+![image](https://github.com/monicabajonerodcastro/SportApp/assets/42516007/615390f4-c2c9-41d1-b50e-fbb9e583c477)
 
