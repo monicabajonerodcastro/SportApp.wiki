@@ -1,3 +1,7 @@
+Para el manejo de los sprints usaremos dos tableros en Jira:
+1. [Tablero desarrollo del proyecto](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/4)
+2. [Tablero desarrollo del arquitectura](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5)
+
 ## Épicas
 
 ### Épicas Web
