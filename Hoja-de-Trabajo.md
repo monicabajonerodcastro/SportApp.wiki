@@ -33,8 +33,9 @@ usuarios latinoamericanos para apoyar la práctica de la actividad física
 
 
 ## Backlog de arquitectura
-El Backlog de Arquitectura se manejó en el [tablero de jira](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5). 
-Para las funcionalidades se manejó en el [tablero de jira](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/4). 
+El Backlog de Arquitectura se manejó en el [tablero de jira](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5).
+
+Las funcionalidades se definieron en el [tablero de jira](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/4). 
 
 Se definen los siguientes ítems relacionados a atributos de calidad:
 
