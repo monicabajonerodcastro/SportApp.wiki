@@ -1,5 +1,5 @@
 ## Épicas
-Las épicas se encuentan definidas en la [página de "milestones"](https://github.com/monicabajonerodcastro/SportApp/milestones) del proyecto en GitHub:
+
 ### Épicas Web
 1. Negocio
 2. Personas
