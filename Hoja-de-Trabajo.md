@@ -33,40 +33,31 @@ usuarios latinoamericanos para apoyar la práctica de la actividad física
 
 
 ## Backlog de arquitectura
-El Backlog de Arquitectura se manejó dentro del mismo [tablero del proyecto](https://github.com/users/monicabajonerodcastro/projects/2). 
-
-Se definen los siguientes ítems relacionados a requisitos funcionales:
-
-* [#1 - Crear Usuario](https://github.com/monicabajonerodcastro/SportApp/issues/1)
-* [#2 - Ingreso de usuarios](https://github.com/monicabajonerodcastro/SportApp/issues/2)
-* [#3 - Registro de Servicios](https://github.com/monicabajonerodcastro/SportApp/issues/3)
-* [#4 - Vista de "Estado de Cuenta"](https://github.com/monicabajonerodcastro/SportApp/issues/4)
-* [#5 - Recordatorios de ingesta de líquido y comida](https://github.com/monicabajonerodcastro/SportApp/issues/5)
-* [#6 - Avisos sobre eventos cercanos](https://github.com/monicabajonerodcastro/SportApp/issues/6)
-* [#7 - Gestión de Sesión de entrenamiento](https://github.com/monicabajonerodcastro/SportApp/issues/7)
-* [#8 - Calendario de Entrenamientos](https://github.com/monicabajonerodcastro/SportApp/issues/8)
+El Backlog de Arquitectura se manejó en el [tablero de jira](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5). 
 
 Se definen los siguientes ítems relacionados a atributos de calidad:
 
-* [#26 - Latencia](https://github.com/monicabajonerodcastro/SportApp/issues/26)
-* [#27 - Escalabilidad](https://github.com/monicabajonerodcastro/SportApp/issues/27)
-* [#28 - Disponibilidad](https://github.com/monicabajonerodcastro/SportApp/issues/28)
+* [AR-20: Disponibilidad](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-20)
+* [AR-21: Escalabilidad](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-21)
+* [AR-22: Latencia](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-22)
 
-Se definieron las siguientes historias necesarias para completar las tareas de Arquitecura bajo la [épica "Arquitectura"](https://github.com/monicabajonerodcastro/SportApp/milestone/5):
-* [#9 - Creación EDT](https://github.com/monicabajonerodcastro/SportApp/issues/9)
-* [#10 - Creación de objetivos de arquitectura](https://github.com/monicabajonerodcastro/SportApp/issues/10)
-* [#11 - Creación de restricciones de negocio](https://github.com/monicabajonerodcastro/SportApp/issues/11)
-* [#12 - Creación de restricciones de tecnología](https://github.com/monicabajonerodcastro/SportApp/issues/12)
-* [#13 - Creación de requisitos de calidad](https://github.com/monicabajonerodcastro/SportApp/issues/13)
-* [#14 - Definición de componentes a probar (Documento de estrategia de pruebas)](https://github.com/monicabajonerodcastro/SportApp/issues/14)
-* [#15 - Definición de alcance de las pruebas (Documento de estrategia de pruebas)](https://github.com/monicabajonerodcastro/SportApp/issues/15)
-* [#16 - Definición de tipos de pruebas (Documento de estrategia de pruebas)](https://github.com/monicabajonerodcastro/SportApp/issues/16)
-* [#17 - Definición de problema de negocio a resolver (Visión de arquitectura)](https://github.com/monicabajonerodcastro/SportApp/issues/17)
-* [#18 - Definición de objetivos de los stakeholders (Visión de Arquitectura)](https://github.com/monicabajonerodcastro/SportApp/issues/19)
-* [#19 - Riesgos (Visión de Arquitectura)](https://github.com/monicabajonerodcastro/SportApp/issues/19)
-* [#20 - Restricciones de negocio y tecnología (Visión de Arquitectura)](https://github.com/monicabajonerodcastro/SportApp/issues/20)
-* [#21 - Esfuerzo estimado para construir la aplicación (Visión de Arquitectura)](https://github.com/monicabajonerodcastro/SportApp/issues/21)
-* [#22 - Modelo de contexto (Visión de Arquitectura)](https://github.com/monicabajonerodcastro/SportApp/issues/22)
-* [#23 - Modelo de dominio (Visión de Arquitectura)](https://github.com/monicabajonerodcastro/SportApp/issues/23)
-* [#24 - Modelo de componentes (Visión de Arquitectura)](https://github.com/monicabajonerodcastro/SportApp/issues/24)
-* [#25 - Modelo de despliegue (Visión de Arquitectura)](https://github.com/monicabajonerodcastro/SportApp/issues/25)
+Se definieron las siguientes historias necesarias para completar las tareas, cada una dentro de su épica correspondiente:
+
+* [AR-2: Definición de problema de negocio a resolver (Visión de arquitectura)](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-2)
+* [AR-3: Definición de objetivos de los stakeholders (Visión de Arquitectura)](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-3)
+* [AR-4: Riesgos (Visión de Arquitectura)](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-4)
+* [AR-5: Restricciones de negocio y tecnología (Visión de Arquitectura)](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-5)
+* [AR-6: Esfuerzo estimado para construir la aplicación (Visión de Arquitectura)](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-6)
+* [AR-7: Modelo de contexto (Visión de Arquitectura)](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-7)
+* [AR-8: Modelo de dominio (Visión de Arquitectura)](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-8)
+* [AR-9: Modelo de componentes (Visión de Arquitectura)](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-9)
+* [AR-10: Modelo de despliegue (Visión de Arquitectura)](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-10)
+* [AR-12: Definición de componentes a probar (Documento de estrategia de pruebas)](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-12)
+* [AR-13: Definición de alcance de las pruebas (Documento de estrategia de pruebas)](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-13)
+* [AR-14: - Definición de tipos de pruebas (Documento de estrategia de pruebas)](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-14)
+* [AR-15: Creación de objetivos de arquitectura](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-15)
+* [AR-16: Creación de restricciones de negocio](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-16)
+* [AR-17: Creación de restricciones de tecnología](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-17)
+* [AR-18: Creación de requisitos de calidad](https://github.com/monicabajonerodcastro/SportApp/issues/13)
+* [AR-25: Creación EDT (Gerencia de Proyectos)](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5?selectedIssue=AR-2)
+
