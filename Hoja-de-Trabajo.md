@@ -26,7 +26,9 @@ usuarios latinoamericanos para apoyar la práctica de la actividad física
 * Se debe poder agendar una sesión con un entrenador/médico en menos de 2 segundos
 * El registro, clasificación y recomendación de planes de un usuarios debe realizarse en menos de 3 segundos
 * El registro de usuarios debe funcionar 7x24x365
+* El servicio de entrenador debe estar disponible durante todo el tiempo del entrenamiento
 * Cuando ocurren eventos masivos, como competencias o salidas deportivas, el registro de usuarios puede darse en grandes volúmenes, se debe seguir  respondiendo en el tiempo establecido, hasta con 1000 registros simultáneos
+* En caso de eventos masivos, por ejemplo travesías de ciclo montañismo, medias maratones o maratones, es necesario que se puedan monitorear y notificar alertas y cambios a los participantes en el mismo tiempo y hasta con 1000 usuarios simultáneos
 * La comunicación con aplicaciones complementarias (como strava) debe realizarse en menos de 2 segundos y se debe garantizar que ningún dato se pierda en caso de no contar con comunicación al momento de enviar la información a la aplicación tercera
 * El cálculo y visualización de indicadores de salud como FTP y VO2 max debe ocurrir en menos de tres segundos después de terminado un evento deportivo
 
