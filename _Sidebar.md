@@ -11,6 +11,6 @@ Semana 2
 
 Semana 3
 * [Escenarios de calidad](https://github.com/monicabajonerodcastro/SportApp/wiki/Escenarios-de-Calidad)
-* [Historias de usuario](https://github.com/monicabajonerodcastro/SportApp/wiki/Historias-de-Usuario)
+* [Historias de usuario y capacidad](https://github.com/monicabajonerodcastro/SportApp/wiki/Historias-de-Usuario)
 * [Estrategia de pruebas](https://github.com/monicabajonerodcastro/SportApp/wiki/Estrategia-de-Pruebas)
 * [Definición de frameworks y ambientes](https://github.com/monicabajonerodcastro/SportApp/wiki/Frameworks-y-Ambientes)
