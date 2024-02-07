@@ -31,8 +31,7 @@ usuarios latinoamericanos para apoyar la práctica de la actividad física
 * En caso de eventos masivos, por ejemplo travesías de ciclo montañismo, medias maratones o maratones, es necesario que se puedan monitorear y notificar alertas y cambios a los participantes en el mismo tiempo y hasta con 1000 usuarios simultáneos
 * La comunicación con aplicaciones complementarias (como strava) debe realizarse en menos de 2 segundos y se debe garantizar que ningún dato se pierda en caso de no contar con comunicación al momento de enviar la información a la aplicación tercera
 * El cálculo y visualización de indicadores de salud como FTP y VO2 max debe ocurrir en menos de tres segundos después de terminado un evento deportivo
-
-
+* Toda la información de un usuario debe estar protegida contra modificaciones no autorizadas (integridad) o consulta de datos personales y médicos (confidencialidad) por personas no autorizadas para ello.
 
 ## Backlog de arquitectura
 El Backlog de Arquitectura se manejó en el [tablero de jira](https://uniandes-npereze.atlassian.net/jira/software/projects/AR/boards/5).
