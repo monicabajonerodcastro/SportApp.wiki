@@ -8,3 +8,9 @@ Semana 2
 * [Hoja de Trabajo](https://github.com/monicabajonerodcastro/SportApp/wiki/Hoja-de-Trabajo)
 * [Documento de estrategia de pruebas](https://github.com/monicabajonerodcastro/SportApp/wiki/Documento-de-Estrategia-de-Pruebas)
 * [Visión de Arquitectura](https://github.com/monicabajonerodcastro/SportApp/wiki/Vision-de-Arquitectura)
+
+Semana 3
+* [Escenarios de calidad](https://github.com/monicabajonerodcastro/SportApp/wiki/Escenarios-de-Calidad)
+* [Historias de usuario](https://github.com/monicabajonerodcastro/SportApp/wiki/Historias-de-Usuario)
+* [Estrategia de pruebas](https://github.com/monicabajonerodcastro/SportApp/wiki/Estrategia-de-Pruebas)
+* [Definición de frameworks y ambientes](https://github.com/monicabajonerodcastro/SportApp/wiki/Frameworks-y-Ambientes)
