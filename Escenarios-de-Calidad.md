@@ -32,19 +32,17 @@
 
 ### Prioridad
 
-* EC005 - (Alto, Alto)
-* EC006
-* EC00
-* EC00
-* EC00
-* EC00
-* EC00
-* EC00
-* EC00
-* EC00
-* EC00
-* EC00
-* EC00
-* EC00
+* AR-31 - (Alto, Alto)
+* AR-32 - (Alto, Alto)
+* AR-27 - (Alto, Medio)
+* AR-28 - (Alto, Medio)
+* AR-29 - (Alto, Medio)
+* AR-30 - (Alto, Medio)
+* AR-33 - (Alto, Medio)
+* AR-34 - (Alto, Medio)
+* AR-35 - (Alto, Medio)
+* AR-36 - (Alto, Medio)
+* AR-37 - (Bajo, Bajo)
+* AR-38 - (Bajo, Bajo)
 
 
