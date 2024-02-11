@@ -33,7 +33,7 @@
 
 Para más detalle de los componentes a probar, revisar el documento de pruebas: [Estrategia de pruebas](https://github.com/monicabajonerodcastro/SportApp/files/14156914/estrategia-pruebas-1.pdf)
 
-### Alcance y tipos de las pruebas:
+### Alcance y tipos de las pruebas - TNT:
 #### Técnicas
 * Manuales/Smoke test
 * Regresión visual
