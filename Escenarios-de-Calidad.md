@@ -16,3 +16,6 @@
 2. **COMO** usuario, **CUANDO** ejecute la opción de opción de registro de plan de entrenamiento **DADO QUE** el modo de operación es en operación normal, **QUIERO QUE** el plan de entrenamiento queda registrado en el sistema. Esto **DEBE SUCEDER** en menos de 3 segundos.
 
 ### Confidencialidad
+1. COMO usuario, CUANDO ejecute la opción de opción de solicitar información de usuario DADO QUE el modo de operación es operación normal, QUIERO que solo se muestre la información autorizada para el usuario. Esto DEBE SUCEDER 100% de las veces que se intente consultar información no autorizada.
+
+2. COMO usuario entrenador, CUANDO ejecute la opción de opción de ver la historia clínica del deportista DADO QUE el modo de operación es operación normal, QUIERO que solo se muestre la información del deportista que tengo asignado. Esto DEBE SUCEDER 100% de las veces que se intente consultar la historia clínica del deportista.
