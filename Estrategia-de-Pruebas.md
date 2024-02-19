@@ -31,23 +31,25 @@
 * Proponer Rutinas Alimenticias (plan premium)
 * Sincronización con aplicaciones de registro deportivos
 
-Para más detalle de los componentes a probar, revisar el documento de pruebas: [Estrategia de pruebas](https://github.com/monicabajonerodcastro/SportApp/files/14156914/estrategia-pruebas-1.pdf)
+Para más detalle de los componentes a probar, revisar el documento de pruebas: 
+[Estrategia_de_Pruebas.pdf](https://github.com/monicabajonerodcastro/SportApp/files/14325031/estrategia-pruebas-v2.pdf)
+
 
 ### Alcance y tipos de las pruebas - TNT:
 #### Técnicas
+* Automatizadas/Playwright
 * Manuales/Smoke test
-* Regresión visual
 
 #### Niveles
 * Pruebas de integración
 * Pruebas de unidad
 * Pruebas de sistema 
-* Pruebas de aceptación
 
 #### Tipos
 * Funcionales: Usabilidad
 * No funcionales: Penetración, rendimiento, accesibilidad, pruebas de estrés.
 * Unitarias
 * End to End
+* Internacionalización
 * Caja negra
 
