@@ -1,5 +1,7 @@
 ## Estrategia de pruebas
 
+
+### Historial de Cambios
 | Versión  | Fecha | Cambios|
 | ------------- | ------------- | ------------- |
 | 1.0  | 11/02/2024| Versión Inicial  |
