@@ -43,7 +43,7 @@
 * Sincronización con aplicaciones de registro deportivos
 
 Para más detalle de los componentes a probar, revisar el documento de pruebas: 
-[Estrategia_de_Pruebas.pdf](https://github.com/monicabajonerodcastro/SportApp/files/14325031/estrategia-pruebas-v2.pdf)
+[Estrategia_de_Pruebas.pdf](https://github.com/monicabajonerodcastro/SportApp/files/14353485/estrategia-pruebas-v2.pdf)
 
 
 ### Alcance y tipos de las pruebas - TNT:
