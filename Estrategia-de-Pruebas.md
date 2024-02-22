@@ -5,11 +5,13 @@
 | Versión  | Fecha | Cambios|
 | ------------- | ------------- | ------------- |
 | 1.0  | 11/02/2024| Versión Inicial  |
-| 1.1  | 18/02/2024| Se ajustan las funcionalidades que van a ser objeto de prueba (Numeral 1.4)|
-|      |           | Actualización de Modelo de Componentes y de Datos(Numeral 1.6 y 1.7)
-|      |           | Actualización de los objetivos de la pruebas (Numeral 2.1)
-|      |           | Actualización de TNT de pruebas (Numeral 2.4)
-|      |           | Actualización de la Distribución de Esfuerzo(Numeral 2.5)
+| 1.1  | 18/02/2024| Se ajustan las funcionalidades que van a ser objeto de prueba (**Numeral 1.4)|
+|      |           | Actualización de Modelo de Componentes y de Datos(**Numeral 1.6 y 1.7)
+|      |           | Actualización de los objetivos de la pruebas (**Numeral 2.1)
+|      |           | Actualización de TNT de pruebas (**Numeral 2.4)
+|      |           | Actualización de la Distribución de Esfuerzo(**Numeral 2.5)
+
+** Los númerales se deben verificar en el PDF.
 
 ### Componentes a probar 
 * Autenticacion de usuarios
