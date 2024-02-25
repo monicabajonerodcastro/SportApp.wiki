@@ -22,3 +22,9 @@ Semana 4
 * [Modelos de arquitectura y patrones detallados](https://github.com/monicabajonerodcastro/SportApp/wiki/Modelo-Arquitectura-Patrones-Detallados)
 * [Diseño del Experimento](https://github.com/monicabajonerodcastro/SportApp/wiki/Diseño-Experimento)
 * [Estrategia de pruebas](https://github.com/monicabajonerodcastro/SportApp/wiki/Estrategia-de-Pruebas)
+
+Semana 5
+* [Tablero del Proyecto](https://github.com/monicabajonerodcastro/SportApp/wiki/Tablero-del-Proyecto)
+* [Modelos de arquitectura y patrones detallados](https://github.com/monicabajonerodcastro/SportApp/wiki/Modelo-Arquitectura-Patrones-Detallados-2)
+* [Diseño del Experimento](https://github.com/monicabajonerodcastro/SportApp/wiki/Diseño-Experimento-2)
+* [Estrategia de pruebas](https://github.com/monicabajonerodcastro/SportApp/wiki/Estrategia-de-Pruebas)
