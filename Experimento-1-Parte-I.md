@@ -5,3 +5,4 @@ El propósito del experimento es que la cola de mensajería de alertas reciba la
 [AR-32](https://uniandes-npereze.atlassian.net/browse/AR-32): **COMO** SportApp, **CUANDO** se envié una alerta de alimentación de plan nutricional al usuario **DADO QUE** el modo de operación es operación normal, **QUIERO** la alerta se envie correctamente al deportista. Esto **DEBE SUCEDER **el 99.99% de las veces.
 
 Documento análisis: 
+[POC-Experimento1.pdf](https://github.com/monicabajonerodcastro/SportApp/files/14476152/POC-Experimento1.pdf)
