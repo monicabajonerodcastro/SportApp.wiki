@@ -29,7 +29,7 @@ Semana 5
 * [Diseño del Experimento](https://github.com/monicabajonerodcastro/SportApp/wiki/Diseño-Experimento-(Parte-2))
 * [Estrategia de pruebas](https://github.com/monicabajonerodcastro/SportApp/wiki/Estrategia-de-Pruebas)
 
-Semana 6
+Semana 6/7
 * [Tablero del Proyecto](https://github.com/monicabajonerodcastro/SportApp/wiki/Tablero-del-Proyecto)
 * [Experimento # 1 - I](https://github.com/monicabajonerodcastro/SportApp/wiki/Experimento-1-Parte-I)
 * [Experimento # 2 - I](https://github.com/monicabajonerodcastro/SportApp/wiki/Experimento-2-Parte-I)
