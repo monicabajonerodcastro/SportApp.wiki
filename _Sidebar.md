@@ -31,6 +31,7 @@ Semana 5
 
 Semana 6 y semana 7
 * [Tablero del Proyecto](https://github.com/monicabajonerodcastro/SportApp/wiki/Tablero-del-Proyecto)
+* [Plan Semanal](https://github.com/monicabajonerodcastro/SportApp/wiki/Plan-Semanal)
 * [Modelos de arquitectura y patrones detallados](https://github.com/monicabajonerodcastro/SportApp/wiki/Modelo-Arquitectura-Patrones-Detallados-(Parte-2))
 * [Experimento # 1 - I](https://github.com/monicabajonerodcastro/SportApp/wiki/Experimento-1-Parte-I)
 * [Experimento # 2 - I](https://github.com/monicabajonerodcastro/SportApp/wiki/Experimento-2-Parte-I)
