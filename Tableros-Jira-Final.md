@@ -1,0 +1,2 @@
+En el siguiente tablero de Jira se encuentran las historias divididas por Sprint y detalladas (Sprint 1) para el inicio de Proyecto 2:
+[Tablero Jira](https://uniandes-npereze.atlassian.net/jira/software/projects/SPR/boards/4/backlog)
