@@ -1,1 +1,1 @@
-En el siguiente enlace se encuentra el documento final de arquitectura: [DOCUMENTO FINAL DE ARQUITECTURA.pdf](https://github.com/monicabajonerodcastro/SportApp/files/14624839/DOCUMENTO.FINAL.DE.ARQUITECTURA.pdf)
+En el siguiente enlace se encuentra el documento final de arquitectura: [DOCUMENTO FINAL DE ARQUITECTURA.pdf](https://github.com/monicabajonerodcastro/SportApp/files/14624989/DOCUMENTO.FINAL.DE.ARQUITECTURA.pdf)
