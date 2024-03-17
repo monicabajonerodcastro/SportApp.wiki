@@ -5,4 +5,5 @@ Los prototipos tanto del cliente Web como de la apliación móvil se encuentran 
 [Prototipo Móvil](https://www.figma.com/file/UDc6azW8o676lL0LrvoMSa/Movil?type=design&mode=design&t=nKvXfsxifdJCEgsK-1)
 
 La guía del usuario se encuentra en el siguiente enlace:
+
 [GUÍA DE NAVEGACIÓN.pdf](https://github.com/monicabajonerodcastro/SportApp/files/14628027/GUIA.DE.NAVEGACION.pdf)
